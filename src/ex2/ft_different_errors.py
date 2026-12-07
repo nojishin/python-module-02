@@ -3,11 +3,11 @@ def garden_operations(operation_number: int) -> None:
         case 0:
             int("abc")
         case 1:
-            tmp = 42 / 0
+            _ = 42 / 0
         case 2:
             open("/non/existent/file")  # noqa: PTH123, SIM115 - open() only
         case 3:
-            tmp = "abc" + 1  # noqa: F841 - intended
+            _ = "abc" + 1
 
 
 def test_error_types() -> None:
